@@ -1,0 +1,4 @@
+{{ if or .IsHome (eq .Section "publications") }}
+{{ $script := resources.Get "js/publication-lightbox.js" | minify | fingerprint }}
+<script src="{{ $script.RelPermalink }}" defer></script>
+{{ end }}

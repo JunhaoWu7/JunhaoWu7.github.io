@@ -1,0 +1,6 @@
+{{ if eq .Section "publications" }}
+{{ $data := resources.Get "data/citations.json" }}
+<script type="application/json" id="publication-citations">{{ $data.Content | transform.Unmarshal | jsonify | safeJS }}</script>
+{{ $script := resources.Get "js/publication-citations.js" | minify | fingerprint }}
+<script src="{{ $script.RelPermalink }}" defer></script>
+{{ end }}

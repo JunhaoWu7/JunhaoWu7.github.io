@@ -1,0 +1,46 @@
+hugoblox:
+  schema: "2.0"
+  
+  identity:
+    name: Junhao Wu
+    type: person
+    tagline: Embodied AI · Robot Foundation Models · Benchmarks
+    description: Junhao Wu researches embodied AI, robot foundation models, and evaluation benchmarks. Incoming PhD student at the College of AI, Tsinghua University (Fall 2027).
+  theme:
+    mode: system
+    pack: default
+    colors:
+      primary: "#6510AD"
+      secondary: "#8B4BC1"
+      neutral: ""
+  typography:
+    font: sans
+    size: md
+  layout:
+    radius: md
+    spacing: comfortable
+    avatar_shape: circle
+  header:
+    enable: true
+    style: navbar
+    sticky: true
+    align: center
+    search: true
+    theme_toggle: true
+  footer:
+    style: minimal
+    language_switcher: true
+  copyright:
+    notice: © {year} {name}
+  content:
+    math:
+      enable: false
+    toc:
+      enable: true
+    reading_time:
+      enable: true
+  search:
+    enable: true
+    # 营销与统计分析
+  marketing:
+    google_analytics: "G-4QSM60EMWN"

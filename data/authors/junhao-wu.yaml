@@ -1,0 +1,164 @@
+slug: "junhao-wu"
+name:
+  display: "Junhao Wu"
+  family: "Wu"
+  given: "JunHao"
+  alternate: "吴俊豪"
+  pronunciation: "junhao wu"
+  pronouns: "he/him"
+  role: "Incoming PhD Student · Fall 2027"
+bio: |-
+  <div class="sidebar-profile-meta">
+    <div class="sidebar-education">
+      <div class="sidebar-education__item">
+        <strong>College of AI, Tsinghua University</strong>
+        <span>Incoming PhD · Fall 2027</span>
+      </div>
+      <div class="sidebar-education__item">
+        <strong>Apex Intelligence</strong>
+        <span>Algorithm Intern</span>
+      </div>
+      <div class="sidebar-education__item">
+        <strong>Dalian University of Technology</strong>
+        <span>Undergraduate · Computer Science</span>
+      </div>
+    </div>
+    <div class="sidebar-research-focus">
+      <span class="sidebar-research-focus__label">Research Interests</span>
+      <span class="sidebar-research-focus__item">Embodied Intelligence</span>
+      <span class="sidebar-research-focus__item">Robot Foundation Models</span>
+      <span class="sidebar-research-focus__item">VLA / WAM · Robust Generalization</span>
+    </div>
+  </div>
+
+is_owner: true
+schema: "hugoblox/author/v1"
+links:
+  - icon: "brands/github"
+    url: "https://github.com/Wwwwwwjh"
+    label: "GitHub"
+  - icon: "hero/at-symbol"
+    url: "mailto:JunHaoWu7@outlook.com"
+    label: "Email"
+  - icon: 🤗
+    url: "https://huggingface.co/JunhaoWu7"
+    label: "Huggingface"
+  - icon: "brands/orcid"
+    url: "https://orcid.org/0009-0007-7604-1203"
+    label: "ORCID"
+  - icon: "brands/google-scholar"
+    url: "https://scholar.google.com/citations?user=pM4JejoAAAAJ&hl=zh-CN"
+    label: "Google Scholar"
+interests:
+  - "VLA & Robot Manipulation"
+ids:
+  orcid: "0009-0007-7604-1203"
+skills:
+  - name: "Skills"
+    items:
+      - label: "Leadership"
+        level: 5
+      - label: "Mathematical Modeling"
+        level: 4
+      - label: "Communication"
+        level: 4
+      - label: "Python / PyTorch"
+        level: 4
+      - label: "LaTeX"
+        level: 3
+  - name: "<span class='hobbies-title'>Hobbies</span>"
+    items:
+      - label: "Marathon"
+        level: 5
+      - label: "Gym"
+        level: 4
+      - label: "Piano"
+        level: 4
+      - label: "Drum"
+        level: 4
+      - label: "Basketball"
+        level: 4
+languages:
+  - name: "Chinese"
+    level: 5
+    label: "Native"
+  - name: "English"
+    level: 4
+    label: "Fluent"
+  - name: "Deutsch"
+    level: 3
+    label: "Basic"
+experience:
+  - role: "Research Intern"
+    org: "Wangxuan Institute of Computer Technology, Peking University"
+    start: "Nov 2025"
+    end: "Feb 2026"
+    summary: "Serving as a Research Intern at **OV3Lab**, under the supervision of **Professor Jiahuan Zhou**. We systematically analyzed the performance degradation of OpenVLA under **visual distribution shifts** and attributed it to environmental perturbations in visual representations. Based on this insight, we developed **a self-supervised training framework** for the vision encoder, introducing **a small number of learnable prompt tokens** optimized with **a redundancy-reduction objective**. Without requiring target-domain data or language model updates, the method effectively enhances visual invariance. Experiments on LIBERO-plus and LIBERO-pro demonstrate consistent robustness improvements under **lighting, layout, and background shifts**, along with **strong zero-shot generalization capability**.
+
+
+
+      ![WicT](Wict.png)\n"
+  - role: "Algorithm Intern"
+    org: "SDIC Intelligence Xiamen Information Co., Ltd (AI Institute)"
+    start: "Mar 2025 "
+    end: "Aug 2025"
+    summary: "Contributed to **a multimodal deepfake detection system** that fuses semantic, frequency-domain, and spatial-domain features for social platform content moderation and evidence extraction. Worked with <font color=#af0000>**100K+ data samples**</font> across multiple modalities; incorporated CLIP-based semantic features, a frequency-branch module (Freq-Net), and a spatial-branch module (CameraPrint), and applied mutual-consistency constraints and contrastive learning to improve fusion. Achieved <font color=#af0000>**0.97 AUC**</font> on the validation set and <font color=#af0000>**93%+**</font> accuracy, delivering a <font color=#af0000>**~8-percentage-point**</font> improvement over a baseline model.
+
+
+      ![MeiyaPico](MeiyaPico.png)\n"
+affiliations: []
+awards:
+    # 国家奖学金
+  - title: "National Scholarship (2024, 2025, 2026)"
+    awarder: ""
+    date: "2024, 2025, 2026"
+    summary: ""
+    icon: "hero/trophy"
+    # 标兵
+  - title: "Outstanding Student Model (Top 1/10)"
+    awarder: ""
+    date: "Oct 2025"
+    summary: ""
+    icon: "hero/sparkles"
+    # 共青团干部标兵
+  - title: "Outstanding Communist Youth League Cadre Model"
+    awarder: ""
+    date: "Apr 2026"
+    summary: ""
+    icon: "hero/check-badge"
+    # 全国大学生嵌入式芯片与系统设计竞赛 国家一等奖
+  - title: "National First Prize, National Undergraduate Embedded Chip and System Design Contest"
+    awarder: ""
+    date: "Present"
+    summary: ""
+    icon: "hero/trophy"
+    # 中国机器人及人工智能大赛全国总决赛 国家一等奖
+  - title: "National First Prize, China Robot and Artificial Intelligence Competition"
+    awarder: ""
+    date: "Present"
+    summary: ""
+    icon: "hero/trophy"
+    # 2025年美国大学生数学建模大赛（MCM/ICM）M奖
+  - title: "Meritorious Winner (M Award), Mathematical Contest in Modeling (MCM/ICM)"
+    awarder: ""
+    date: "May 2025"
+    summary: ""
+    icon: "hero/trophy"
+    # 中国大学生计算机设计大赛 国家二等奖
+  - title: "National Second Prize, Chinese Collegiate Computing Competition"
+    awarder: ""
+    date: "Present"
+    summary: ""
+    icon: "hero/trophy"
+    # 全国大学生英语竞赛国家三等奖
+  - title: "National Third Prize for Three Consecutive Years, National English Competition for College Students (NECCS)"
+    awarder: ""
+    date: "2024, 2025, 2026"
+    summary: ""
+    icon: "hero/trophy"
+    # 优秀三好学生
+  - title: "Outstanding Merit Student (Top 1/10)"
+    awarder: ""
+    date: "2024, 2025"
+    summary: ""
+    icon: "hero/check-badge"

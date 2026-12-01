@@ -1,0 +1,18 @@
+{
+  "rift": {
+    "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+    "bibtex": "@misc{rift2026,\n  title = {{RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?}},\n  author = {Wu, Junhao and Yang, Haoyun and Huo, Yixiao and Zhou, Alex and Chen, Yongchao},\n  year = {2026},\n  eprint = {2611.41314},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.41314}\n}\n"
+  },
+  "simuguard": {
+    "title": "When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks",
+    "bibtex": "@misc{simuguard2026,\n  title = {{When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks}},\n  author = {Zhou, Alex and Wu, Junhao and Zhou, Xueyang and Huo, Yixiao and Gao, Hongcheng and Zhu, Di and Zhang, Zhenghao and Chen, Yongchao},\n  year = {2026},\n  eprint = {2610.41857},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.41857}\n}\n"
+  },
+  "libero-pro2": {
+    "title": "LIBERO-Pro2.0: A Benchmark for Evaluating the Robustness of Embodied Foundation Models",
+    "bibtex": "@misc{liberopro22026,\n  title = {{LIBERO-Pro2.0: A Benchmark for Evaluating the Robustness of Embodied Foundation Models}},\n  author = {Zhou, Xueyang and Xu, Yangming and Li, Qianjiang and Tie, Guiyao and Wu, Junhao and Huang, Ziheng and Zhang, Guowen and Yuan, Zhijie and Wu, Di and Chu, Duanfeng and Zhou, Pan and Sun, Lichao and Chen, Yongchao},\n  year = {2026},\n  eprint = {2610.24587},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.24587}\n}\n"
+  },
+  "asi-bench": {
+    "title": "ASI-Bench: At the Dawn of Artificial Superintelligence",
+    "bibtex": "@misc{asibench2026,\n  title = {{ASI-Bench: At the Dawn of Artificial Superintelligence}},\n  author = {Zhou, Junwei and Sun, Zhen and Li, Binyu and Zhou, Jiangyu and Pan, Yuexi and Wang, Hengyu and Ren, Honghe and Jia, Xiaohan and Zhou, Xueyang and Cao, Xiaoyu and Chen, Yongchao and Feng, Yuanning and Wu, Junhao and Zhang, Cheng and Chen, Sijia and Xue, Haoyu and You, Chengsong and Wang, Huan and Wu, Koutian and Gao, Peigan and Wu, Jiakun and Li, Wenzhe and Shang, Ergan and Zheng, Qingyuan and Zhou, Jingjing and Jia, Ruixuan and Xu, Yan and Zhang, Hongrui and Ma, Xiao-Han and Cheng, Zhengxiang and Hao, Yuexing and Mai, Liting and Ji, Xianglin and Zhang, Wenjun and Chen, Zhuofan and Huang, Yixiao and Wang, Chi and Hua, Wenyue and Hao, Yilun and Zhai, Yuantao and Zhao, Ziyan and Xie, Jingyan},\n  year = {2026},\n  eprint = {2608.17271},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2608.17271}\n}\n"
+  }
+}
