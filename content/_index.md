@@ -108,24 +108,6 @@ sections:
             </div>
           </article>
 
-          <article class="publication-card publication-card--paper" id="not-where-you-think">
-            <a class="publication-card__visual" href="/images/publications/not-where-you-think-cover.jpg" target="_blank" rel="noopener" aria-label="Enlarge publication figure" title="Click to enlarge">
-              <img src="/images/publications/not-where-you-think-cover.jpg" alt="Not Where You Think project cover: robot manipulation and error costs across phases" loading="lazy" width="1200" height="630" decoding="async">
-            </a>
-            <div class="publication-card__content">
-              <div class="publication-card__meta"><span class="publication-card__status">arXiv</span><span>Robotics &#183; 2026</span></div>
-              <h3>Not Where You Think: Which Steps Matter to Robot Policies</h3>
-              <p class="publication-card__authors">Haoyun Yang, Ziheng Huang, Ruixi Zhou, <strong>Junhao Wu</strong>, Xueyang Zhou, Yi Ding, Yongchao Chen</p>
-              <p class="publication-card__summary">Probing when errors and corrections matter in robot policies, revealing that pre-contact approach is more vulnerable to perturbations than grasping across VLA and world action models.</p>
-              <div class="publication-card__links">
-                <a class="publication-card__link" href="https://arxiv.org/abs/2612.03212" target="_blank" rel="noopener">Paper <span aria-hidden="true">&#8599;</span></a>
-                <a class="publication-card__link" href="https://not-where-you-think.github.io/" target="_blank" rel="noopener">Project <span aria-hidden="true">&#8599;</span></a>
-                <a class="publication-card__link" href="https://github.com/FlowerNeverFade/Not-Where-You-Think" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
-                <a class="publication-card__link" href="https://huggingface.co/datasets/FlowerNeverFade/Not-Where-You-Think" target="_blank" rel="noopener">Huggingface <span aria-hidden="true">&#8599;</span></a>
-              </div>
-            </div>
-          </article>
-
           <article class="publication-card publication-card--paper publication-card--libero">
             <a class="publication-card__visual" href="/images/publications/libero-pro2-overview.webp" target="_blank" rel="noopener" aria-label="Enlarge publication figure" title="Click to enlarge">
               <img src="/images/publications/libero-pro2-overview.webp" alt="Overview of LIBERO-Pro2.0 static distribution shifts and runtime interventions" loading="lazy" width="1405" height="720" decoding="async">
