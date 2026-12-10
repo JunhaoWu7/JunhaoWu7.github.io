@@ -1,4 +1,8 @@
 {
+  "not-where-you-think": {
+    "title": "Not Where You Think: Which Steps Matter to Robot Policies",
+    "bibtex": "@misc{yang2026notwhere,\n  title = {{Not Where You Think: Which Steps Matter to Robot Policies}},\n  author = {Yang, Haoyun and Huang, Ziheng and Zhou, Ruixi and Wu, Junhao and Zhou, Xueyang and Ding, Yi and Chen, Yongchao},\n  year = {2026},\n  eprint = {2612.03212},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO},\n  url = {https://arxiv.org/abs/2612.03212}\n}\n"
+  },
   "rift": {
     "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
     "bibtex": "@misc{rift2026,\n  title = {{RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?}},\n  author = {Wu, Junhao and Yang, Haoyun and Huo, Yixiao and Zhou, Alex and Chen, Yongchao},\n  year = {2026},\n  eprint = {2611.41314},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.41314}\n}\n"

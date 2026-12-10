@@ -4131,3 +4131,17 @@ a:focus-visible, button:focus-visible {
 .citation-actions { margin-top: 0.75rem; flex-wrap: wrap; }
 .citation-copy { border: 1px solid #ddd4e8; border-radius: 6px; }
 .citation-actions [role=status] { font-size: 0.85rem; }
+
+/* Preserve the original five-phase overview without stretching or cropping. */
+#not-where-you-think .publication-card__visual,
+#not-where-you-think .publication-detail__visual {
+  align-self: center !important;
+  aspect-ratio: 2062 / 555 !important;
+}
+#not-where-you-think .publication-card__visual img,
+#not-where-you-think .publication-detail__visual img {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}

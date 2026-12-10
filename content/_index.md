@@ -73,6 +73,24 @@ sections:
       title: Selected Publications
       text: |-
         <div class="selected-publications">
+          <article class="publication-card publication-card--paper" id="not-where-you-think">
+            <a class="publication-card__visual" href="/images/publications/not-where-you-think.webp" target="_blank" rel="noopener" aria-label="Enlarge publication figure" title="Click to enlarge">
+              <img src="/images/publications/not-where-you-think.webp" alt="Error costs and correction gains across free motion, approach, grasp, carry, and release" loading="lazy" width="2062" height="555" decoding="async">
+            </a>
+            <div class="publication-card__content">
+              <div class="publication-card__meta"><span class="publication-card__status">arXiv</span><span>Robotics &#183; 2026</span></div>
+              <h3>Not Where You Think: Which Steps Matter to Robot Policies</h3>
+              <p class="publication-card__authors">Haoyun Yang, Ziheng Huang, Ruixi Zhou, <strong>Junhao Wu</strong>, Xueyang Zhou, Yi Ding, Yongchao Chen</p>
+              <p class="publication-card__summary">Probing when errors and corrections matter in robot policies, revealing that pre-contact approach is more vulnerable to perturbations than grasping across VLA and world action models.</p>
+              <div class="publication-card__links">
+                <a class="publication-card__link" href="https://arxiv.org/abs/2612.03212" target="_blank" rel="noopener">Paper <span aria-hidden="true">&#8599;</span></a>
+                <a class="publication-card__link" href="https://not-where-you-think.github.io/" target="_blank" rel="noopener">Project <span aria-hidden="true">&#8599;</span></a>
+                <a class="publication-card__link" href="https://github.com/FlowerNeverFade/Not-Where-You-Think" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+                <a class="publication-card__link" href="https://huggingface.co/datasets/FlowerNeverFade/Not-Where-You-Think" target="_blank" rel="noopener">Huggingface <span aria-hidden="true">&#8599;</span></a>
+              </div>
+            </div>
+          </article>
+
           <article class="publication-card publication-card--paper" id="rift">
             <a class="publication-card__visual" href="/images/publications/rift-overview.webp" target="_blank" rel="noopener" aria-label="Enlarge publication figure" title="Click to enlarge">
               <img src="/images/publications/rift-overview.webp" alt="RIFT benchmark overview" loading="lazy" width="1200" height="750" decoding="async">
