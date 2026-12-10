@@ -74,8 +74,8 @@ sections:
       text: |-
         <div class="selected-publications">
           <article class="publication-card publication-card--paper" id="not-where-you-think">
-            <a class="publication-card__visual" href="/images/publications/not-where-you-think.webp" target="_blank" rel="noopener" aria-label="Enlarge publication figure" title="Click to enlarge">
-              <img src="/images/publications/not-where-you-think.webp" alt="Error costs and correction gains across free motion, approach, grasp, carry, and release" loading="lazy" width="2062" height="555" decoding="async">
+            <a class="publication-card__visual" href="/images/publications/not-where-you-think-cover.jpg" target="_blank" rel="noopener" aria-label="Enlarge publication figure" title="Click to enlarge">
+              <img src="/images/publications/not-where-you-think-cover.jpg" alt="Not Where You Think project cover: robot manipulation and error costs across phases" loading="lazy" width="1200" height="630" decoding="async">
             </a>
             <div class="publication-card__content">
               <div class="publication-card__meta"><span class="publication-card__status">arXiv</span><span>Robotics &#183; 2026</span></div>
